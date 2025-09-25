@@ -1,0 +1,60 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; 
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #000; 
+}
+
+
+#backgroundCanvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  z-index: 0;
+}
+
+
+.stopwatch-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #00ffff;
+  text-align: center;
+  z-index: 10; 
+    user-select: none;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+#timeDisplay {
+  font-size: 3em;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.buttons button {
+  background: #00ffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  margin: 0 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+  color: #000;
+}
+
+.buttons button:hover {
+  background: #00cccc;
+}
